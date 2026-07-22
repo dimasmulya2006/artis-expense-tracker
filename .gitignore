@@ -1,0 +1,89 @@
+# ============================================================
+#   ARTIS Coffee Shop - Expense Tracker
+#   .gitignore — File & folder yang TIDAK ikut ke GitHub
+# ============================================================
+
+
+# ----------------------------------------------------------
+# 🔑 FILE SENSITIF / KONFIGURASI
+# ----------------------------------------------------------
+# Koneksi database (berisi password/kredensial server)
+config.php
+
+# Script setup sementara — hapus setelah dipakai
+setup_password.php
+
+
+# ----------------------------------------------------------
+# 📁 FOLDER UPLOAD (foto nota/struk dari user)
+# ----------------------------------------------------------
+# Sembunyikan isi folder uploads/ tapi tetap buat foldernya di repo
+uploads/*
+
+# Kecualikan file .gitkeep agar folder uploads/ tetap ada di repo
+!uploads/.gitkeep
+
+
+# ----------------------------------------------------------
+# 🖥️ FILE SISTEM OPERASI
+# ----------------------------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+
+# ----------------------------------------------------------
+# 💻 FILE EDITOR / IDE
+# ----------------------------------------------------------
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains (PhpStorm, WebStorm, dll)
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Notepad++
+npp_backup/
+
+
+# ----------------------------------------------------------
+# 📦 DEPENDENCY (jika nanti pakai Composer)
+# ----------------------------------------------------------
+vendor/
+composer.lock
+
+
+# ----------------------------------------------------------
+# 📋 FILE LOG & CACHE
+# ----------------------------------------------------------
+*.log
+*.cache
+*.tmp
+*.temp
+/logs/
+/cache/
+
+
+# ----------------------------------------------------------
+# 🔐 FILE ENVIRONMENT (jika nanti pakai .env)
+# ----------------------------------------------------------
+.env
+.env.local
+.env.production
